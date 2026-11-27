@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nexuslm.in/sitemap.xml
-
+Sitemap: https://preet1804.github.io/nexuslm/sitemap.xml

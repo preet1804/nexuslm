@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const msg = `*NEW CLIENT INQUIRY — NEXUS LM WEBSITE*\n----------------------------------------\n*Name:* ${name}\n*Business Name:* ${business}\n*Contact:* ${phone}\n*Email:* ${email}\n*Service Required:* ${service}\n*Estimated Budget:* ${budget}\n*Project Details:* ${desc}\n----------------------------------------\nSent via nexuslm.in Contact Form`;
+      const msg = `*NEW CLIENT INQUIRY — NEXUS LM WEBSITE*\n----------------------------------------\n*Name:* ${name}\n*Business Name:* ${business}\n*Contact:* ${phone}\n*Email:* ${email}\n*Service Required:* ${service}\n*Estimated Budget:* ${budget}\n*Project Details:* ${desc}\n----------------------------------------\nSent via NEXUS LM Website`;
 
       const waUrl = `https://wa.me/916355049071?text=${encodeURIComponent(msg)}`;
       window.open(waUrl, '_blank');

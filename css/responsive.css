@@ -350,3 +350,34 @@
     max-width: 1320px;
   }
 }
+
+.case-study-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.case-study-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 1.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-subtle);
+}
+
+@media (min-width: 900px) {
+  .case-study-row {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .case-study-row {
+    padding: 1.25rem;
+  }
+}
